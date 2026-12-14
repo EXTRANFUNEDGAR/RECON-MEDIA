@@ -1,4 +1,4 @@
-# Social Media Downloader
+# RECON-MEDIA
 
 Aplicación de escritorio con interfaz moderna (`customtkinter`) para descargar **imágenes y videos en la máxima calidad disponible** desde Instagram, TikTok, X/Twitter, YouTube y otras redes, usando [`yt-dlp`](https://github.com/yt-dlp/yt-dlp) y [`gallery-dl`](https://github.com/mikf/gallery-dl).
 
@@ -38,8 +38,8 @@ Si falta algún metadato se usa `desconocido` y la fecha actual.
 ## Instalación
 
 ```bash
-git clone https://github.com/TU_USUARIO/social-media-downloader.git
-cd social-media-downloader
+git clone https://github.com/TU_USUARIO/RECON-MEDIA.git
+cd RECON-MEDIA
 pip install -r requirements.txt
 python app.py
 ```
