@@ -27,7 +27,7 @@ class App(ctk.CTk):
         super().__init__()
         ctk.set_appearance_mode("dark")
         ctk.set_default_color_theme("blue")
-        self.title("Social Media Downloader — máxima calidad")
+        self.title("RECON-MEDIA")
         self.geometry("920x900")
         self.minsize(840, 780)
 
