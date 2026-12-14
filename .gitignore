@@ -179,3 +179,27 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+
+# Descargas y temporales de la app
+descargas/
+.staging_*/
+
+# Credenciales: NUNCA subir
+cookies.txt
+*cookies*.txt
+*.cookies
+
+# Editores / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
